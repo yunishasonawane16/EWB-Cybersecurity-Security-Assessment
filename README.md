@@ -154,7 +154,6 @@ EWB-Cybersecurity-Security-Assessment/
 ├── nslookup.txt
 ├── whatweb.txt
 └── nikto.txt
-```
 
 ## ⚖️ Ethical & Legal Disclaimer
 
@@ -173,7 +172,7 @@ Never conduct security testing without explicit authorization.
 - Batch: 4
 - Project: Cybersecurity Mini Project
 - Project Title: Security Assessment Using Kali Linux and Metasploitable 2
-- **Prepared by: Yunisha Sonawane**
+- **Prepared by: Yunisha Dinesh Sonawane**
 - Submission Date: 29 December 2026
 
 ## 🚀 Learning Outcomes
