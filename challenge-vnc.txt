@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Mon Dec 28 12:46:46 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 5900 -oN challenge-vnc.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.00097s latency).
+
+PORT     STATE SERVICE VERSION
+5900/tcp open  vnc     VNC (protocol 3.3)
+MAC Address: 08:00:27:32:A9:E5 (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 28 12:46:47 2026 -- 1 IP address (1 host up) scanned in 0.87 seconds
