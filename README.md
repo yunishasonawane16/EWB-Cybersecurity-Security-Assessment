@@ -114,7 +114,7 @@ Risk levels are preliminary assessment priorities, not confirmed exploitability 
 ## 📁 Repository Structure
 
 ```text
-Security-Assessment-Project/
+EWB-Cybersecurity-Security-Assessment/
 │
 ├── README.md
 ├── Security-Assessment-Report.pdf
